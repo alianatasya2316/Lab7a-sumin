@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "500150399829",
+    "project_id": "lab7a-sumin",
+    "storage_bucket": "lab7a-sumin.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:500150399829:android:1cf5031c590af7e42af5dc",
+        "android_client_info": {
+          "package_name": "com.example.lab7a_sumin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAosIYrTQIa4x9YX2RiEIBA2uapNwL1tlA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
